@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Client</title>
+    <!--Boottrap-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css"
+    />
+
+    <!--AOS-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .slider-container {
+        overflow: hidden;
+        position: relative;
+      }
+
+      .slider-track {
+        display: flex;
+        width: max-content;
+        animation: slideLeft 20s linear infinite;
+      }
+
+      @keyframes slideLeft {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+
+      .slider-track img {
+        margin: 0 15px;
+        height: 100px;
+        object-fit: cover;
+      }
+
+      /* Optional: hide scrollbar */
+      .slider-container::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.png" type="image/png" />
+  </head>
+  <body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+      <div
+        class="container-fluid d-flex justify-content-center align-items-center"
+      >
+        <div class="hero-section" data-aos="fade-up">
+          <a class="navbar-brand d-flex align-items-center me-4" href="#">
+            <img
+              src="images/logo1.png"
+              alt="logo"
+              style="width: 50px; height: 50px"
+              class="me-2"
+            />
+            Yamaha Vixion Community
+          </a>
+        </div>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="visimisi.html">Visi Misi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="event.html">Event</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                More
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li>
+                  <a class="dropdown-item" href="profile.html">Profile</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="product.html">Product</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="galeri.html">Gallery</a>
+                </li>
+                <li><a class="dropdown-item" href="client.html">Client</a></li>
+                <li>
+                  <a class="dropdown-item" href="contact.html">Contact</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--Akhir Navbar-->
+    <!--Images-->
+    <!-- Client Section -->
+    <!-- <section class="py-5 mt-5" data-aos="fade-up">
+      <div class="container text-center">
+        <h1 class="mb-4">Client Kami</h1>
+        <div class="row justify-content-center g-4">
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-1.jpg"
+              alt="Client 1"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-2.png"
+              alt="Client 2"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-3.png"
+              alt="Client 3"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-7.png"
+              alt="Client 7"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+        </div>
+
+        <div class="row justify-content-center g-4">
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-4.png"
+              alt="Client 4"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-5.png"
+              alt="Client 5"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-6.jpg"
+              alt="Client 6"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <img
+              src="images/client-8.png"
+              alt="Client 8"
+              class="img-fluid rounded shadow-sm"
+              style="height: 100px; object-fit: cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Client Section -->
+    <section class="py-5 mt-5 bg-light" data-aos="fade-up">
+      <div class="container text-center">
+        <h1 class="mb-4">Client Kami</h1>
+
+        <div class="slider-container">
+          <div class="slider-track">
+            <img
+              src="images/client-1.jpg"
+              alt="Client 1"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-2.png"
+              alt="Client 2"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-3.png"
+              alt="Client 3"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-7.png"
+              alt="Client 7"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-4.png"
+              alt="Client 4"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-5.png"
+              alt="Client 5"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-6.jpg"
+              alt="Client 6"
+              class="img-fluid rounded shadow-sm"
+            />
+            <img
+              src="images/client-8.png"
+              alt="Client 8"
+              class="img-fluid rounded shadow-sm"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- End Client Section -->
+
+    <!-- Footer -->
+    <footer class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="socials mb-3">
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter"></i></a>
+        <a href="#"> <i class="bi bi-facebook"></i></a>
+        <a href="https://wa.me/6281513729971"><i class="bi bi-whatsapp"></i></a>
+      </div>
+
+      <p class="text-white fw-bold">
+        Created with <i class="bi bi-heart-fill text-danger"></i> by
+        <a
+          href="https://www.instagram.com/relawan_212/"
+          class="text-white fw-bold"
+          >Fachroel</a
+        >
+      </p>
+    </footer>
+    <script>
+      AOS.init({
+        once: false,
+        duration: 1000,
+        easing: "ease-in-out",
+      });
+    </script>
+  </body>
+</html>

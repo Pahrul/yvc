@@ -1,0 +1,350 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* ⬅️ ganti dari center */
+  background: #f5f5f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  flex-direction: column;
+}
+body,
+h2 {
+  text-align: center;
+}
+
+main {
+  flex: 1; /* biar isi mendorong footer ke bawah */
+}
+
+p {
+  text-align: justify;
+}
+
+/*Hover*/
+/* Ubah juga warna teks link saat hover langsung */
+
+/* .navbar {
+  background-color: #6e5a5a;
+} */
+
+.navbar .nav-item .nav-link {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #3d2929; /* warna default teks */
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+/* Saat link di-hover */
+.navbar .nav-item .nav-link:hover {
+  background-color: #daac1d; /* warna latar saat hover */
+  color: white; /* teks jadi putih agar kontras */
+  transform: scale(1.05); /* sedikit membesar biar ada efek interaktif */
+}
+
+/* Saat link aktif (halaman yang sedang dibuka) */
+.navbar .nav-item .nav-link.active {
+  background-color: transparent; /* bisa ubah sesuai tema */
+  color: black;
+}
+
+/* Dropdown muncul saat hover */
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; /* biar tidak ada delay/space aneh */
+}
+
+/* Optional: Tambahkan transisi halus */
+.dropdown-menu {
+  transition: all 0.3s ease;
+}
+
+/* Akhir  Hover */
+
+.navbarSupportedContent .nav-link {
+  background-color: #daac1d;
+}
+
+.container-fluid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  min-height: 100vh; /* tinggi penuh layar */
+  display: flex;
+  flex-direction: column; /* susun vertikal: h1, img, paragraf */
+  align-items: center; /* tengah horizontal */
+  justify-content: center; /* tengah vertikal */
+  text-align: center;
+  padding: 2rem;
+  background: #f5f5f5;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  gap: 1.5rem;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  color: #3d2929;
+  font-weight: bold;
+}
+
+.hero-content img {
+  width: 180px;
+  height: auto;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin: 0;
+}
+.hero > div {
+  flex: 1 1 300px;
+}
+
+.hero img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 10%;
+}
+
+.hero h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* .hero p {
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+} */
+
+/* Visi Misi */
+
+.visi-misi {
+  background-color: #fff;
+  color: #333;
+}
+
+.visi-misi h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #daac1d;
+}
+
+.visi-misi h3 {
+  color: #3d2929;
+  margin-bottom: 1rem;
+}
+
+.visi-misi p,
+.visi-misi ul {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.visi-misi ul {
+  padding-left: 1.2rem;
+}
+
+.visi-misi ul li {
+  margin-bottom: 0.75rem;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.visi-misi ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #daac1d;
+}
+
+.diamond-grid {
+  position: relative;
+  width: 300px; /* bisa kamu atur sesuai kebutuhan */
+  margin: 0 auto;
+  height: 300px;
+}
+
+.diamond {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  transform: rotate(-45deg);
+  border: 2px solid #000;
+  position: absolute;
+}
+
+.diamond img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: rotate(-45deg);
+}
+
+/* Posisi masing-masing untuk membentuk jajaran genjang */
+.diamond:nth-child(1) {
+  top: 0;
+  left: 100px;
+}
+.diamond:nth-child(2) {
+  top: 100px;
+  left: 0;
+}
+.diamond:nth-child(3) {
+  top: 100px;
+  left: 200px;
+}
+.diamond:nth-child(4) {
+  top: 200px;
+  left: 100px;
+}
+
+/* Akhir About */
+
+/* Image Event*/
+
+.card-img-top {
+  width: 100%; /* agar mengikuti lebar card */
+  height: 200px; /* ukuran tinggi sama semua */
+  object-fit: cover; /* gambar menyesuaikan dan terpotong rapi */
+}
+
+/* Gambar page index */
+.hero-section2 {
+  display: flex;
+  flex-direction: column; /* urut vertikal */
+  align-items: center; /* tengah horizontal */
+  justify-content: center; /* tengah vertikal */
+  gap: 1rem;
+}
+
+.hero-section2 h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  color: #3d2929;
+}
+
+.hero-section2 img {
+  width: 200px;
+  height: auto;
+}
+
+.hero-paragraph {
+  max-width: 800px;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+}
+/*SVG */
+.wave {
+  display: block;
+  width: 100%;
+  height: 120px; /* bisa ubah sesuai varian */
+  line-height: 0;
+}
+
+.wave.flipped {
+  transform: scaleY(-1);
+}
+
+.container h1 {
+  text-align: center;
+  justify-items: center;
+}
+
+.vidio-profile {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*Footer*/
+footer .socials .bi {
+  margin-left: 10px;
+  margin-right: 10px;
+  color: azure;
+}
+
+footer .socials :hover {
+  /* background-color: #daac1d; */
+  color: #daac1d;
+  size: 10px;
+}
+
+footer .socials a {
+  color: #ffffff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+footer {
+  width: 100%; /* ⬅️ tambahkan ini */
+  background-color: #3d2929;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .navbar .nav-item .nav-link {
+    font-size: 1rem;
+    .wave {
+      height: 80px;
+    }
+  }
+}
+
+/* Animasi Slider di client */
+
+.slider-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-track {
+  display: flex;
+  width: max-content;
+  animation: slideRight 20s linear infinite;
+}
+
+@keyframes slideRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.slider-track img {
+  margin: 0 15px;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* Optional: hide scrollbar */
+.slider-container::-webkit-scrollbar {
+  display: none;
+}
